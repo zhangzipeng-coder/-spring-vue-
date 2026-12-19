@@ -1,0 +1,90 @@
+server:
+  port: ${APP_PORT:8080}
+  forward-headers-strategy: framework
+
+spring:
+  application:
+    name: mall-recommend
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/mall_recommend?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false&rewriteBatchedStatements=true}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 4
+      connection-timeout: 10000
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/schema.sql
+      data-locations: classpath:db/data.sql
+      encoding: UTF-8
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
+  jackson:
+    time-zone: Asia/Shanghai
+    date-format: yyyy-MM-dd HH:mm:ss
+    default-property-inclusion: always
+    serialization:
+      write-dates-as-timestamps: false
+  task:
+    scheduling:
+      pool:
+        size: 2
+  mvc:
+    async:
+      # AI 流式回答（含 RAG 检索、多轮工具调用）可能超过容器默认 30s 异步超时
+      request-timeout: 180s
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+app:
+  timezone: Asia/Shanghai
+  public-base-url: ${APP_PUBLIC_BASE_URL:http://localhost:8080}
+  frontend-origin: ${FRONTEND_ORIGIN:http://localhost:5173}
+  upload-dir: ${APP_UPLOAD_DIR:./uploads}
+  jwt:
+    secret: ${JWT_SECRET:shiguang-mall-dev-only-jwt-secret-change-me-in-production-2026-0123456789}
+    expire-seconds: ${JWT_EXPIRE_SECONDS:86400}
+  admin:
+    init-password: ${ADMIN_INIT_PASSWORD:Admin@123456}
+  demo:
+    enabled: ${DEMO_DATA_ENABLED:true}
+    # 仅演示环境使用：设为 true 时启动过程会清空全部演示数据表并重新生成（含推荐离线计算与评测）
+    reset: ${DEMO_RESET:false}
+  ai:
+    base-url: ${AI_BASE_URL:https://api.siliconflow.cn/v1}
+    api-key: ${SILICONFLOW_API_KEY:}
+    chat-model: ${AI_CHAT_MODEL:Qwen/Qwen2.5-7B-Instruct}
+    embedding-model: ${AI_EMBEDDING_MODEL:BAAI/bge-m3}
+    embedding-dim: 1024
+    max-tokens: 1200
+    temperature: 0.4
+    top-p: 0.8
+    rag-min-vector-score: 0.35
+    rag-top-k: 5
+    rag-max-context-chars: 3500
+    rate-per-minute: 10
+    rate-per-day: 100
+    max-concurrent-streams: 2
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+logging:
+  level:
+    root: INFO
+    com.shiguang.mall: INFO

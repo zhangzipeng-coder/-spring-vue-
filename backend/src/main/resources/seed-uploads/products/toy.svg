@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="toy">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF6E7"/><stop offset="1" stop-color="#FDFBF4"/></linearGradient>
+ <radialGradient id="glow" cx="0.72" cy="0.18" r="0.7"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<rect width="800" height="600" fill="url(#glow)"/>
+<circle cx="118" cy="112" r="58" fill="#FFFFFF" opacity=".45"/>
+<circle cx="690" cy="486" r="88" fill="#FFFFFF" opacity=".35"/>
+<circle cx="672" cy="108" r="24" fill="#FFFFFF" opacity=".6"/>
+
+  <ellipse cx="400" cy="484" rx="200" ry="22" fill="#7F6412" opacity=".10"/>
+  <rect x="238" y="308" width="164" height="164" rx="30" fill="#0C8C84"/>
+  <circle cx="320" cy="390" r="40" fill="#D2F6F1"/>
+  <rect x="412" y="308" width="164" height="164" rx="30" fill="#3494E6"/>
+  <path d="M494 344l14 28 30 5-22 22 5 30-27-14-27 14 5-30-22-22 30-5z" fill="#FFFFFF" opacity=".9"/>
+  <rect x="322" y="152" width="164" height="156" rx="30" fill="#FBEA8E"/>
+  <path d="M404 188l34 58h-68z" fill="#0C8C84"/>
+  <path d="M590 176l12 24 24 12-24 12-12 24-12-24-24-12 24-12z" fill="#6FDCD2"/>
+</svg>

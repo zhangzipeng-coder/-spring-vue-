@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="snack">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCF6E6"/><stop offset="1" stop-color="#FDFBF3"/></linearGradient>
+ <radialGradient id="glow" cx="0.72" cy="0.18" r="0.7"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<rect width="800" height="600" fill="url(#glow)"/>
+<circle cx="118" cy="112" r="58" fill="#FFFFFF" opacity=".45"/>
+<circle cx="690" cy="486" r="88" fill="#FFFFFF" opacity=".35"/>
+<circle cx="672" cy="108" r="24" fill="#FFFFFF" opacity=".6"/>
+
+  <ellipse cx="400" cy="484" rx="160" ry="20" fill="#7F6412" opacity=".10"/>
+  <rect x="278" y="192" width="244" height="280" rx="54" fill="#FFFFFF" stroke="#1C3A42" stroke-width="10"/>
+  <rect x="288" y="130" width="224" height="72" rx="30" fill="#0C8C84"/>
+  <path d="M330 156h140" stroke="#6FDCD2" stroke-width="10" stroke-linecap="round"/>
+  <rect x="316" y="292" width="168" height="130" rx="28" fill="#FBEA8E"/>
+  <circle cx="360" cy="340" r="15" fill="#0C8C84"/><circle cx="404" cy="322" r="13" fill="#D8C39A"/><circle cx="444" cy="350" r="16" fill="#3494E6"/><circle cx="378" cy="384" r="14" fill="#D8C39A"/><circle cx="428" cy="390" r="12" fill="#0C8C84"/>
+  <path d="M240 270l12 24 24 12-24 12-12 24-12-24-24-12 24-12z" fill="#6FDCD2"/>
+  <circle cx="566" cy="238" r="14" fill="#EC4C6F" opacity=".6"/>
+</svg>

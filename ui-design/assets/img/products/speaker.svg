@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="speaker">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E7F3FF"/><stop offset="1" stop-color="#F5FBFF"/></linearGradient>
+ <radialGradient id="glow" cx="0.72" cy="0.18" r="0.7"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<rect width="800" height="600" fill="url(#glow)"/>
+<circle cx="118" cy="112" r="58" fill="#FFFFFF" opacity=".45"/>
+<circle cx="690" cy="486" r="88" fill="#FFFFFF" opacity=".35"/>
+<circle cx="672" cy="108" r="24" fill="#FFFFFF" opacity=".6"/>
+
+  <ellipse cx="400" cy="486" rx="180" ry="22" fill="#2276C9" opacity=".10"/>
+  <path d="M540 214c38 40 38 122 0 162M572 184c62 66 62 190 0 256" stroke="#3494E6" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M260 214c-38 40-38 122 0 162M228 184c-62 66-62 190 0 256" stroke="#8FCCFF" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <rect x="292" y="140" width="216" height="332" rx="78" fill="#0C8C84"/>
+  <circle cx="400" cy="234" r="60" fill="#1C3A42"/>
+  <circle cx="400" cy="234" r="32" fill="#6FDCD2"/>
+  <circle cx="400" cy="234" r="12" fill="#1C3A42"/>
+  <circle cx="400" cy="362" r="34" fill="#0C6F6A"/>
+  <circle cx="400" cy="362" r="14" fill="#A6ECE4"/>
+  <rect x="358" y="420" width="84" height="16" rx="8" fill="#D2F6F1"/>
+</svg>

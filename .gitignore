@@ -1,0 +1,26 @@
+# ---- Java / Maven 构建产物 ----
+backend/target/
+*.class
+
+# ---- 前端依赖与构建产物 ----
+frontend/node_modules/
+frontend/dist/
+
+# ---- 运行期上传文件与日志 ----
+backend/uploads/
+uploads/
+backend/*.log
+*.log
+
+# ---- 本地私有配置（数据库密码、AI 密钥等请放在环境变量或本地忽略文件中，禁止提交） ----
+backend/src/main/resources/application-local.yml
+backend/src/main/resources/application-local.properties
+.env
+.env.local
+
+# ---- IDE 与操作系统文件 ----
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
