@@ -37,18 +37,6 @@
             <Icon v-if="loading" name="loader" :size="18" cls="spin" />{{ loading ? '登录中…' : '登录' }}<Icon v-if="!loading" name="arrow-right" :size="18" />
           </button>
         </form>
-        <div class="auth-divider">演示账号 · 一键填入</div>
-        <div class="quick-login-grid">
-          <button type="button" class="quick-login" :disabled="loading" @click="quick('demo01', 'Demo@123456')">
-            <span class="avatar avatar--brand avatar--sm">满</span>
-            <span><b>普通用户 · demo01</b><span>浏览推荐、下单与 AI 客服</span></span>
-          </button>
-          <button type="button" class="quick-login quick-login--admin" :disabled="loading" @click="quick('admin', 'Admin@123456')">
-            <span class="avatar avatar--sky avatar--sm">管</span>
-            <span><b>管理员 · admin</b><span>经营概览与推荐运营后台</span></span>
-          </button>
-        </div>
-        <div class="login-demo-tip mt-12">演示账号：普通用户 <code>demo01</code> ~ <code>demo32</code>，密码 <code>Demo@123456</code>；管理员 <code>admin</code>，初始密码 <code>Admin@123456</code>（部署时可通过环境变量覆盖）。</div>
         <div class="auth-foot">还没有账号？<RouterLink class="auth-link" to="/register">立即注册</RouterLink></div>
         <p class="auth-terms">登录即表示同意平台规则与隐私说明。演示环境数据均为虚构，模拟支付不产生真实扣款。</p>
       </div>
@@ -95,9 +83,4 @@ async function doLogin() {
   }
 }
 function submit() { doLogin() }
-async function quick(username, password) {
-  form.username = username
-  form.password = password
-  await doLogin()
-}
 </script>
